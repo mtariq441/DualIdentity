@@ -6,31 +6,31 @@ import { Crown, Leaf, Rocket, MapPin, Lightbulb, Users, Recycle, Building, TreeP
 const experiences = [
   {
     category: "Greatness Tours",
-    title: "Innovation, Branding, Leadership",
-    description: "Walk in the footsteps of Vienna's greatest innovators and learn from their timeless principles.",
+    title: "Leadership, Innovation & Personal Branding",
+    description: "Experience Vienna through the lens of history's most influential leaders, innovators, and visionaries who shaped the world from this imperial city.",
     image: "https://pixabay.com/get/ga85764eed136a78f03f6e15f6e132371109c53a8e28949c188a397f9996644c2c3335deee470e46ea012477eb8c3594193c95656e2e937500c0d34e2b9632211_1280.jpg",
     features: [
-      { icon: MapPin, text: "Historic Leadership Sites" },
-      { icon: Lightbulb, text: "Innovation Workshops" },
-      { icon: Users, text: "Executive Networking" }
+      { icon: MapPin, text: "Imperial Leadership Legacy Tours" },
+      { icon: Lightbulb, text: "Innovation & Mindset Workshops" },
+      { icon: Users, text: "Executive Networking Experiences" }
     ],
-    buttonText: "Explore Leadership Tours",
-    buttonClass: "bg-primary hover:bg-primary/90 text-primary-foreground",
+    buttonText: "Discover Personal Greatness",
+    buttonClass: "luxury-button text-white",
     accentColor: "primary",
     icon: Crown
   },
   {
     category: "Greatness through Sustainability",
-    title: "Recycling, Green Architecture, Urban Planning",
-    description: "Discover how Vienna became Europe's most liveable city through sustainable innovation.",
+    title: "Sustainable Cities, Green Innovation & Future Planning",
+    description: "Explore Vienna's transformation into Europe's most sustainable capital through cutting-edge urban planning, renewable energy, and circular economy initiatives.",
     image: "https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
     features: [
-      { icon: Recycle, text: "Circular Economy Models" },
-      { icon: Building, text: "Green Architecture Tours" },
-      { icon: TreePine, text: "Urban Forest Projects" }
+      { icon: Recycle, text: "Circular Economy Success Stories" },
+      { icon: Building, text: "Green Architecture & Smart Buildings" },
+      { icon: TreePine, text: "Urban Sustainability Projects" }
     ],
-    buttonText: "Explore Sustainability",
-    buttonClass: "bg-urban hover:bg-urban/90 text-urban-foreground",
+    buttonText: "Discover Urban Greatness",
+    buttonClass: "luxury-button-urban text-white",
     accentColor: "urban",
     icon: Leaf
   },
@@ -53,66 +53,84 @@ const experiences = [
 
 export default function ExperiencesSection() {
   return (
-    <section id="experiences" className="py-20 bg-background">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="experiences" className="section-padding bg-gradient-to-b from-background to-muted/30">
+      <div className="container-premium">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-20"
         >
-          <h2 className="font-serif text-4xl md:text-5xl font-bold mb-4" data-testid="experiences-title">
-            Our Experiences
+          <div className="inline-block px-6 py-2 bg-luxury-gold/10 rounded-full text-sm font-medium text-luxury-gold tracking-wider uppercase mb-6">
+            Premium Experiences
+          </div>
+          <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6" data-testid="experiences-title">
+            Curated Vienna Journeys
           </h2>
-          <p className="text-xl text-muted-foreground" data-testid="experiences-subtitle">
-            Three categories of transformative Vienna journeys
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto font-light leading-relaxed" data-testid="experiences-subtitle">
+            Three distinct paths to discover Vienna's greatness, each designed to inspire 
+            and transform through immersive storytelling and expert-guided exploration.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-10">
           {experiences.map((experience, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.2 }}
+              transition={{ duration: 0.8, delay: index * 0.15 }}
               viewport={{ once: true }}
               className="group"
             >
-              <Card className="h-full overflow-hidden border border-border shadow-lg transition-all duration-300 hover:scale-102 hover:shadow-2xl" data-testid={`card-experience-${index}`}>
+              <div className="premium-card h-full overflow-hidden group" data-testid={`card-experience-${index}`}>
                 <div className="relative overflow-hidden">
                   <img
                     src={experience.image}
                     alt={`${experience.title} experience`}
-                    className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
                   />
-                </div>
-                <CardContent className="p-6">
-                  <div className="flex items-center mb-3">
-                    <experience.icon className={`h-5 w-5 mr-2 ${experience.accentColor === 'primary' ? 'text-primary' : experience.accentColor === 'urban' ? 'text-urban' : 'text-primary'}`} />
-                    <span className={`font-semibold text-sm ${experience.accentColor === 'primary' ? 'text-primary' : experience.accentColor === 'urban' ? 'text-urban' : 'gradient-text'}`}>
-                      {experience.category}
-                    </span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300" />
+                  <div className="absolute top-6 left-6">
+                    <div className="flex items-center space-x-2">
+                      <experience.icon className={`h-6 w-6 text-white`} />
+                      <span className="text-white font-medium text-sm tracking-wide uppercase">
+                        {experience.category}
+                      </span>
+                    </div>
                   </div>
-                  <h3 className="font-serif text-2xl font-bold mb-3">{experience.title}</h3>
-                  <p className="text-muted-foreground mb-4 text-sm">{experience.description}</p>
-                  <div className="space-y-2 mb-6">
+                </div>
+                <CardContent className="p-8">
+                  <h3 className="font-serif text-2xl lg:text-3xl font-bold mb-4 leading-tight">{experience.title}</h3>
+                  <p className="text-muted-foreground mb-6 text-base font-light leading-relaxed">{experience.description}</p>
+                  <div className="space-y-4 mb-8">
                     {experience.features.map((feature, featureIndex) => (
-                      <div key={featureIndex} className="flex items-center text-sm">
-                        <feature.icon className={`h-4 w-4 mr-2 flex-shrink-0 ${experience.accentColor === 'primary' ? 'text-primary' : experience.accentColor === 'urban' ? 'text-urban' : 'text-primary'}`} />
-                        {feature.text}
+                      <div key={featureIndex} className="flex items-start text-sm group/item">
+                        <div className={`flex-shrink-0 w-8 h-8 rounded-lg flex items-center justify-center mr-3 transition-colors ${
+                          experience.accentColor === 'primary' ? 'bg-primary/10 group-hover/item:bg-primary/20' : 
+                          experience.accentColor === 'urban' ? 'bg-urban/10 group-hover/item:bg-urban/20' : 
+                          'bg-primary/10 group-hover/item:bg-primary/20'
+                        }`}>
+                          <feature.icon className={`h-4 w-4 ${
+                            experience.accentColor === 'primary' ? 'text-primary' : 
+                            experience.accentColor === 'urban' ? 'text-urban' : 
+                            'text-primary'
+                          }`} />
+                        </div>
+                        <span className="font-medium leading-relaxed">{feature.text}</span>
                       </div>
                     ))}
                   </div>
-                  <Button 
-                    className={`w-full py-3 font-semibold transition-all duration-300 hover:scale-105 ${experience.buttonClass}`}
+                  <button 
+                    className={`w-full py-4 font-semibold text-lg transition-all duration-300 group/btn ${experience.buttonClass}`}
                     data-testid={`button-${experience.buttonText.toLowerCase().replace(/\s+/g, '-')}`}
                   >
                     {experience.buttonText}
-                  </Button>
+                    <experience.icon className="ml-2 h-5 w-5 transition-transform group-hover/btn:scale-110" />
+                  </button>
                 </CardContent>
-              </Card>
+              </div>
             </motion.div>
           ))}
         </div>

@@ -75,20 +75,24 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-muted/30">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contact" className="section-padding bg-gradient-to-b from-muted/20 to-background">
+      <div className="max-w-5xl mx-auto px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-12"
+          className="text-center mb-16"
         >
-          <h2 className="font-serif text-4xl font-bold mb-4" data-testid="contact-title">
-            Plan Your Experience
+          <div className="inline-block px-6 py-2 bg-luxury-gold/10 rounded-full text-sm font-medium text-luxury-gold tracking-wider uppercase mb-6">
+            Get Started
+          </div>
+          <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6" data-testid="contact-title">
+            Plan Your Vienna Journey
           </h2>
-          <p className="text-xl text-muted-foreground" data-testid="contact-subtitle">
-            Let's create a transformative Vienna journey tailored to your goals
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto font-light leading-relaxed" data-testid="contact-subtitle">
+            Begin your transformation with a bespoke Vienna experience designed specifically 
+            for your organization's goals and aspirations.
           </p>
         </motion.div>
 
@@ -98,36 +102,36 @@ export default function ContactSection() {
           transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <Card className="border border-border shadow-lg">
-            <CardContent className="p-8">
-              <form onSubmit={handleSubmit} className="space-y-6" data-testid="contact-form">
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div>
-                    <Label htmlFor="organizationName" className="block text-sm font-medium mb-2">
+          <div className="premium-card">
+            <CardContent className="p-10 lg:p-12">
+              <form onSubmit={handleSubmit} className="space-y-8" data-testid="contact-form">
+                <div className="grid lg:grid-cols-2 gap-8">
+                  <div className="space-y-2">
+                    <Label htmlFor="organizationName" className="text-base font-semibold text-foreground">
                       Organization Name *
                     </Label>
                     <Input
                       id="organizationName"
                       type="text"
-                      placeholder="Your organization"
+                      placeholder="Enter your organization name"
                       value={formData.organizationName}
                       onChange={(e) => handleInputChange("organizationName", e.target.value)}
-                      className="w-full"
+                      className="w-full h-12 text-base border-2 focus:ring-2 focus:ring-primary/20 transition-all"
                       data-testid="input-organization"
                       required
                     />
                   </div>
-                  <div>
-                    <Label htmlFor="contactPerson" className="block text-sm font-medium mb-2">
+                  <div className="space-y-2">
+                    <Label htmlFor="contactPerson" className="text-base font-semibold text-foreground">
                       Contact Person *
                     </Label>
                     <Input
                       id="contactPerson"
                       type="text"
-                      placeholder="Your name"
+                      placeholder="Enter your full name"
                       value={formData.contactPerson}
                       onChange={(e) => handleInputChange("contactPerson", e.target.value)}
-                      className="w-full"
+                      className="w-full h-12 text-base border-2 focus:ring-2 focus:ring-primary/20 transition-all"
                       data-testid="input-contact-person"
                       required
                     />
@@ -218,35 +222,48 @@ export default function ContactSection() {
                   </div>
                 </div>
 
-                <Button
+                <button
                   type="submit"
                   disabled={submitInquiry.isPending}
-                  className="w-full bg-gradient-to-r from-primary to-urban text-white py-4 h-auto text-lg font-semibold hover:scale-105 transition-all duration-300"
+                  className="w-full bg-gradient-to-r from-primary via-primary to-urban text-white py-5 text-xl font-semibold rounded-xl transition-all duration-300 hover:shadow-luxury hover:-translate-y-1 disabled:opacity-50 disabled:transform-none"
                   data-testid="button-submit-inquiry"
                 >
-                  {submitInquiry.isPending ? "Submitting..." : "Submit Inquiry"}
-                  <Send className="ml-2 h-5 w-5" />
-                </Button>
+                  {submitInquiry.isPending ? (
+                    <span className="flex items-center justify-center">
+                      <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white mr-3"></div>
+                      Creating Your Experience...
+                    </span>
+                  ) : (
+                    <span className="flex items-center justify-center group">
+                      Begin Your Journey
+                      <Send className="ml-3 h-6 w-6 transition-transform group-hover:translate-x-1" />
+                    </span>
+                  )}
+                </button>
               </form>
 
-              <div className="mt-8 grid md:grid-cols-2 gap-6 pt-6 border-t border-border">
-                <div className="flex items-center space-x-3">
-                  <MapPin className="h-5 w-5 text-primary flex-shrink-0" />
+              <div className="mt-10 grid lg:grid-cols-2 gap-8 pt-8 border-t border-border/50">
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <MapPin className="h-6 w-6 text-primary" />
+                  </div>
                   <div>
-                    <div className="font-medium">Vienna, Austria</div>
-                    <div className="text-sm text-muted-foreground">Central European Excellence</div>
+                    <div className="font-semibold text-lg">Vienna, Austria</div>
+                    <div className="text-muted-foreground font-light">Heart of Central European Excellence</div>
                   </div>
                 </div>
-                <div className="flex items-center space-x-3">
-                  <Mail className="h-5 w-5 text-urban flex-shrink-0" />
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 bg-urban/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Mail className="h-6 w-6 text-urban" />
+                  </div>
                   <div>
-                    <div className="font-medium">hello@viennagreatness.com</div>
-                    <div className="text-sm text-muted-foreground">Response within 24 hours</div>
+                    <div className="font-semibold text-lg">hello@inthefootstepsofgreatness.com</div>
+                    <div className="text-muted-foreground font-light">Bespoke response within 24 hours</div>
                   </div>
                 </div>
               </div>
             </CardContent>
-          </Card>
+          </div>
         </motion.div>
       </div>
     </section>

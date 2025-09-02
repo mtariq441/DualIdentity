@@ -1,0 +1,170 @@
+2. Project Goals
+1. Project Overview
+In the Footsteps of Greatness is a tourism and educational brand that inspires
+through thought-provoking experiences. Its products — tours, workshops, audio tours,
+and future interactive activities — connect history, the present, and visions of the future.
+The “footsteps of greatness” carry a double meaning:
+Inspire and Attract Clients: Position In the Footsteps of Greatness as a
+unique brand bridging education, tourism, and professional development.
+Communicate personal greatness (tours about
+people/leadership) and urban greatness (tours about sustainability/city
+development).
+Create strong landing pages for companies,
+conferences, and universities, showing benefits for leadership training and
+team building.
+Provide clear messaging for educators and
+institutions about sustainability tours, workshops, and future activities.
+Show how the concept connects past, present, and
+future in Vienna, inspiring forward-thinking dialogue.
+The website must present these two pillars clearly and elegantly, appealing both to
+companies/conferences (leadership, innovation, team development) and schools/youth
+(education, sustainability, city planning).
+● Personal greatness: inspiring stories of leaders, innovators, artists, and
+visionaries who shaped Vienna.
+● Urban greatness: the greatness of Vienna as a city, from its historic planning
+to its role as a leader in sustainability and urban development.
+●
+● SupportB2BSales:
+● HighlightInnovation:
+● ClarifytheTwoPillars:
+● EngageSchools&Youth:
+Greatness Website Breakdown
+3. Target Audience
+4. Branding Guidelines
+Geography
+Secondary Clients
+● Slogan Idea:
+● Color Palette:
+● Fonts:
+● Logo:
+● Style Direction:
+● Companies seeking leadership/innovation programs.
+● Conference organizers looking for add-on tours.
+● Universities and executive programs.
+● Schools and youth groups.
+● Locals interested in urban sustainability projects.
+● Tourists seeking more educational, thought-provoking experiences.
+● Initial focus: Vienna.
+● Expansion: other European cities with relevant history and sustainability
+focus.
+● Languages: English and German from launch.
+Keep existing website palette (as per current logo/colors). One
+option is using subtle dual accents: one colour for personal greatness and one
+colour for urban greatness.
+Continue with existing identity.
+Alreadyexists; use consistently across all pages.
+I’m open to suggestions. I like our existing style but I don’t
+wantittolimityour creative process.
+“Where History Inspires Tomorrow.
+”
+Primary Clients (B2B)
+Greatness Website Breakdown
+6. Number of Pages & Sitemap
+Main Menu (Top Navigation)
+5. Platform & Technical Requirements
+●
+●
+●
+●
+●
+3.
+4.
+: WordPress + Elementor Pro
+: English & German at launch
+: Integrated (metadata, schema, blog support)
+: None — all inquiries via forms.
+: Hostinger
+○ Our Philosophy (past–present–future concept)
+○ Partners
+○ Why Companies Choose Us
+○ Suggested Tours & Programs
+○ Benefits (leadership, incentives, conference add-ons)
+○ Greatness Tours (Personal Greatness: leadership, innovation,
+branding, mindset)
+○ Greatness through Sustainability (Urban Greatness: tours + workshops
++booklets + audio tours + treasure hunt)
+○ Future Vienna (visionary tours, e.g., imagining Vienna’s future)
+Experiences
+For Companies
+CMS
+Languages
+SEO
+Booking System
+Hosting
+1. Home
+2. About Us
+Greatness Website Breakdown
+5.
+6.
+7.
+● Philosophy: explain personal greatness + urban greatness.
+● Why Vienna: context for the city as inspiration.
+● Partners logos + some info. Invitation to become a partner
+● Privacy Policy, Terms of Use, Social Media, Newsletter signup
+○ Why Schools Choose Us
+○ Suggested Tours & Programs
+○ Benefits (interactive learning, sustainability, urban development)
+● Can be similar to what we have already now. Use the slogan
+→ “Where History Inspires Tomorrow.
+”
+● Intro: Explain the dual meaning + past–present–future concept.
+● Highlight pillars: Greatness Tours | Greatness through Sustainability
+● Audience call-outs: “For Companies” / “For Schools & Youth”
+● CTA: “Book Now”
+About Us
+Footer(Global)
+Blog
+Contact Us
+Home
+Hero Section:
+For Schools & Youth
+7. Page-by-Page Layout Suggestions
+Greatness Website Breakdown
+Blog
+Contact Us
+Experiences
+For Companies
+For Schools & Youth
+● Form: “Plan Your Experience” (custom inquiry).
+● Contact details, office address.
+● Short articles explaining the concept and products.
+● Benefits: team building, incentives, leadership inspiration.
+● Suggested tours/workshops.
+● CTA: Inquire Now.
+● Benefits: interactive learning, understanding sustainability, connecting
+past–present–future.
+● Suggested tours/workshops.
+● CTA: Inquire Now.
+● Greatness Tours: flagship tour + the different tours about greatness and
+leadership, greatness and innovation, greatness and branding, greatness and
+mindset, greatness and networking, etc.
+● Greatness through Sustainability: tours about urban changes, transport,
+recycling, green architecture, etc.
+● Future Vienna: dedicated visionary experiences and Workshops.
+Greatness Website Breakdown
+11. Timeline
+10. Inspiration Websites
+9. Functional Requirements
+8. Content & Media Responsibility
+● : Mid-2026
+● Inquiry forms on all product pages.
+● Multi-language switch (English/German).
+● Blog with SEO support.
+● Newsletter signup.
+●
+(inthefootstepsofgreatness.com)
+● Jacada Travel (https://www.jacadatravel.com) → for elegance and
+storytelling.
+● First in Service (https://firstinservice.com) → for strong B2B messaging and
+exclusivity.
+● Urban Future Conference (https://urban-future.org) → for inspiration on
+sustainability/urban design branding.
+● TEDx Vienna (https://www.tedxvienna.at) → for intellectual yet accessible
+design.
+● Text: Provided by us. You can create the basic layout with filler text.
+● Images: Will depend on your design. We already have some ideas for banner
+images and have some existing ones already.
+● Video: We are open to suggestions.
+Ideal Launch Date
+In the footsteps of Greatness existing website
+Greatness Website Breakdown

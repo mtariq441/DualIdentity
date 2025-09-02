@@ -51,11 +51,16 @@ export default function Navigation() {
     <nav className="fixed top-0 w-full bg-background/95 backdrop-blur-sm border-b border-border z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="flex items-center space-x-2">
+          <div className="flex items-center space-x-3">
             <Mountain className="text-primary h-8 w-8" data-testid="logo-icon" />
-            <span className="font-serif font-bold text-xl gradient-text" data-testid="logo-text">
-              Vienna Greatness
-            </span>
+            <div className="flex flex-col">
+              <span className="font-serif font-bold text-lg gradient-text leading-tight" data-testid="logo-text">
+                In the Footsteps
+              </span>
+              <span className="font-serif font-bold text-lg gradient-text leading-tight -mt-1">
+                of Greatness
+              </span>
+            </div>
           </div>
           
           <div className="hidden md:flex items-center space-x-8">

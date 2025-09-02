@@ -61,10 +61,14 @@ export default function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <Mountain className="text-primary h-8 w-8" />
-              <span className="font-serif font-bold text-xl" data-testid="footer-logo">Vienna Greatness</span>
+              <div className="flex flex-col">
+                <span className="font-serif font-bold text-lg leading-tight" data-testid="footer-logo">In the Footsteps</span>
+                <span className="font-serif font-bold text-lg leading-tight -mt-1">of Greatness</span>
+              </div>
             </div>
-            <p className="text-background/80 mb-6 max-w-md" data-testid="footer-description">
-              Where history inspires tomorrow. Experience Vienna through transformative journeys that blend leadership, innovation, and sustainability.
+            <p className="text-background/80 mb-6 max-w-md font-light leading-relaxed" data-testid="footer-description">
+              Where history inspires tomorrow. Experience Vienna through transformative journeys connecting 
+              personal greatness with urban innovation, designed for discerning organizations and institutions.
             </p>
             <div className="flex space-x-4">
               <Button
@@ -177,7 +181,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-background/20 pt-8 flex flex-col md:flex-row justify-between items-center text-background/60 text-sm">
-          <p data-testid="footer-copyright">&copy; 2024 Vienna Greatness Tours. All rights reserved.</p>
+          <p data-testid="footer-copyright">&copy; 2024 In the Footsteps of Greatness. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <button className="hover:text-background transition-colors" data-testid="footer-privacy">
               Privacy Policy
