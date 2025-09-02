@@ -1,7 +1,8 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useState, useRef } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Crown, Leaf, Rocket, MapPin, Lightbulb, Users, Recycle, Building, TreePine, Brain, Cog, Globe } from "lucide-react";
+import { Crown, Leaf, Rocket, MapPin, Lightbulb, Users, Recycle, Building, TreePine, Brain, Cog, Globe, ChevronLeft, ChevronRight, Play } from "lucide-react";
 
 const experiences = [
   {
@@ -52,87 +53,207 @@ const experiences = [
 ];
 
 export default function ExperiencesSection() {
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
+  const sectionRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start end", "end start"]
+  });
+  
+  const y = useTransform(scrollYProgress, [0, 1], [100, -100]);
+
+  const nextSlide = () => {
+    setCurrentSlide((prev) => (prev + 1) % experiences.length);
+  };
+
+  const prevSlide = () => {
+    setCurrentSlide((prev) => (prev - 1 + experiences.length) % experiences.length);
+  };
+
   return (
-    <section id="experiences" className="section-padding bg-gradient-to-b from-background to-muted/30">
-      <div className="container-premium">
+    <section id="experiences" className="section-padding bg-gradient-to-br from-muted/20 via-background to-muted/30 relative overflow-hidden" ref={sectionRef}>
+      {/* Parallax Background Elements */}
+      <motion.div 
+        className="absolute inset-0 opacity-10"
+        style={{ y }}
+      >
+        <div className="absolute top-20 left-10 w-64 h-64 bg-primary/20 rounded-full blur-3xl" />
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-urban/20 rounded-full blur-3xl" />
+      </motion.div>
+
+      <div className="container-premium relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-center mb-20"
+          className="text-center mb-24"
         >
-          <div className="inline-block px-6 py-2 bg-luxury-gold/10 rounded-full text-sm font-medium text-luxury-gold tracking-wider uppercase mb-6">
-            Premium Experiences
+          <div className="premium-glass inline-block px-8 py-3 rounded-full text-sm font-medium tracking-wider uppercase mb-8 border border-white/20">
+            <span className="text-gradient-gold">Cinematic Experiences</span>
           </div>
-          <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6" data-testid="experiences-title">
-            Curated Vienna Journeys
+          <h2 className="font-serif text-5xl md:text-6xl lg:text-7xl font-black mb-8 leading-[0.9]" data-testid="experiences-title">
+            <span className="block">Suggested Programs</span>
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary/80 to-urban">& Experiences</span>
           </h2>
-          <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto font-light leading-relaxed" data-testid="experiences-subtitle">
-            Three distinct paths to discover Vienna's greatness, each designed to inspire 
-            and transform through immersive storytelling and expert-guided exploration.
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-5xl mx-auto font-light leading-relaxed" data-testid="experiences-subtitle">
+            Immersive carousel of transformative Vienna journeys, each with parallax storytelling 
+            and cinematic presentation designed for visionary organizations.
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-3 gap-10">
-          {experiences.map((experience, index) => (
+        {/* Carousel Container */}
+        <div className="relative">
+          {/* Carousel Navigation */}
+          <div className="flex justify-between items-center mb-12">
+            <div className="flex space-x-4">
+              {experiences.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => setCurrentSlide(index)}
+                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                    currentSlide === index ? 'bg-primary scale-125' : 'bg-muted-foreground/30 hover:bg-muted-foreground/60'
+                  }`}
+                />
+              ))}
+            </div>
+            <div className="flex space-x-2">
+              <motion.button
+                onClick={prevSlide}
+                className="premium-glass p-3 rounded-xl border border-white/20 hover:bg-white/10 transition-all duration-300"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <ChevronLeft className="h-5 w-5" />
+              </motion.button>
+              <motion.button
+                onClick={nextSlide}
+                className="premium-glass p-3 rounded-xl border border-white/20 hover:bg-white/10 transition-all duration-300"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <ChevronRight className="h-5 w-5" />
+              </motion.button>
+            </div>
+          </div>
+
+          {/* Carousel Content */}
+          <div className="relative overflow-hidden rounded-3xl">
             <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: index * 0.15 }}
-              viewport={{ once: true }}
-              className="group"
+              className="flex"
+              animate={{ x: `${-currentSlide * 100}%` }}
+              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
             >
-              <div className="premium-card h-full overflow-hidden group" data-testid={`card-experience-${index}`}>
-                <div className="relative overflow-hidden">
-                  <img
-                    src={experience.image}
-                    alt={`${experience.title} experience`}
-                    className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300" />
-                  <div className="absolute top-6 left-6">
-                    <div className="flex items-center space-x-2">
-                      <experience.icon className={`h-6 w-6 text-white`} />
-                      <span className="text-white font-medium text-sm tracking-wide uppercase">
-                        {experience.category}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <CardContent className="p-8">
-                  <h3 className="font-serif text-2xl lg:text-3xl font-bold mb-4 leading-tight">{experience.title}</h3>
-                  <p className="text-muted-foreground mb-6 text-base font-light leading-relaxed">{experience.description}</p>
-                  <div className="space-y-4 mb-8">
-                    {experience.features.map((feature, featureIndex) => (
-                      <div key={featureIndex} className="flex items-start text-sm group/item">
-                        <div className={`flex-shrink-0 w-8 h-8 rounded-lg flex items-center justify-center mr-3 transition-colors ${
-                          experience.accentColor === 'primary' ? 'bg-primary/10 group-hover/item:bg-primary/20' : 
-                          experience.accentColor === 'urban' ? 'bg-urban/10 group-hover/item:bg-urban/20' : 
-                          'bg-primary/10 group-hover/item:bg-primary/20'
-                        }`}>
-                          <feature.icon className={`h-4 w-4 ${
-                            experience.accentColor === 'primary' ? 'text-primary' : 
-                            experience.accentColor === 'urban' ? 'text-urban' : 
-                            'text-primary'
-                          }`} />
-                        </div>
-                        <span className="font-medium leading-relaxed">{feature.text}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <button 
-                    className={`w-full py-4 font-semibold text-lg transition-all duration-300 group/btn ${experience.buttonClass}`}
-                    data-testid={`button-${experience.buttonText.toLowerCase().replace(/\s+/g, '-')}`}
+              {experiences.map((experience, index) => (
+                <div key={index} className="w-full flex-shrink-0 px-2">
+                  <motion.div
+                    className="group scale-on-hover"
+                    onHoverStart={() => setHoveredCard(index)}
+                    onHoverEnd={() => setHoveredCard(null)}
                   >
-                    {experience.buttonText}
-                    <experience.icon className="ml-2 h-5 w-5 transition-transform group-hover/btn:scale-110" />
-                  </button>
-                </CardContent>
-              </div>
+                    <div className="premium-card h-full overflow-hidden bg-gradient-to-br from-card to-card/50 border-2 border-white/10" data-testid={`card-experience-${index}`}>
+                      <div className="relative overflow-hidden h-96">
+                        <motion.img
+                          src={experience.image}
+                          alt={`${experience.title} experience`}
+                          className="w-full h-full object-cover"
+                          animate={{
+                            scale: hoveredCard === index ? 1.1 : 1,
+                          }}
+                          transition={{ duration: 0.6 }}
+                        />
+                        
+                        {/* Video Play Overlay */}
+                        <motion.div
+                          className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                          whileHover={{ opacity: 1 }}
+                        >
+                          <motion.div
+                            className="premium-glass p-6 rounded-full border border-white/30"
+                            whileHover={{ scale: 1.1 }}
+                            whileTap={{ scale: 0.9 }}
+                          >
+                            <Play className="h-8 w-8 text-white" />
+                          </motion.div>
+                        </motion.div>
+
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
+                        
+                        {/* Category Badge */}
+                        <div className="absolute top-6 left-6">
+                          <motion.div
+                            className="premium-glass px-4 py-2 rounded-full border border-white/30"
+                            whileHover={{ scale: 1.05 }}
+                          >
+                            <div className="flex items-center space-x-2">
+                              <experience.icon className="h-5 w-5 text-white" />
+                              <span className="text-white font-medium text-sm tracking-wider uppercase">
+                                {experience.category}
+                              </span>
+                            </div>
+                          </motion.div>
+                        </div>
+
+                        {/* Quick Summary Overlay */}
+                        <motion.div
+                          className="absolute bottom-0 left-0 right-0 p-6 text-white"
+                          initial={{ y: 20, opacity: 0 }}
+                          animate={{
+                            y: hoveredCard === index ? 0 : 20,
+                            opacity: hoveredCard === index ? 1 : 0
+                          }}
+                          transition={{ duration: 0.3 }}
+                        >
+                          <h4 className="font-serif text-lg font-bold mb-2">{experience.title}</h4>
+                          <p className="text-sm text-white/90 line-clamp-2">{experience.description}</p>
+                        </motion.div>
+                      </div>
+                      <CardContent className="p-8">
+                        <h3 className="font-serif text-3xl lg:text-4xl font-bold mb-6 leading-tight">{experience.title}</h3>
+                        <p className="text-muted-foreground mb-8 text-lg font-light leading-relaxed">{experience.description}</p>
+                        
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+                          {experience.features.map((feature, featureIndex) => (
+                            <motion.div
+                              key={featureIndex}
+                              className="flex flex-col items-center text-center p-4 premium-glass rounded-xl border border-white/10 group/item"
+                              whileHover={{ scale: 1.02, y: -2 }}
+                            >
+                              <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-3 transition-colors ${
+                                experience.accentColor === 'primary' ? 'bg-primary/20 group-hover/item:bg-primary/30' : 
+                                experience.accentColor === 'urban' ? 'bg-urban/20 group-hover/item:bg-urban/30' : 
+                                'bg-primary/20 group-hover/item:bg-primary/30'
+                              }`}>
+                                <feature.icon className={`h-6 w-6 ${
+                                  experience.accentColor === 'primary' ? 'text-primary' : 
+                                  experience.accentColor === 'urban' ? 'text-urban' : 
+                                  'text-primary'
+                                }`} />
+                              </div>
+                              <span className="font-medium text-sm leading-tight">{feature.text}</span>
+                            </motion.div>
+                          ))}
+                        </div>
+                        
+                        <motion.button 
+                          className={`w-full py-5 font-semibold text-lg transition-all duration-300 group/btn rounded-xl ${experience.buttonClass}`}
+                          whileHover={{ scale: 1.02 }}
+                          whileTap={{ scale: 0.98 }}
+                          data-testid={`button-${experience.buttonText.toLowerCase().replace(/\s+/g, '-')}`}
+                        >
+                          <span className="flex items-center justify-center">
+                            {experience.buttonText}
+                            <experience.icon className="ml-3 h-6 w-6 transition-transform group-hover/btn:scale-110" />
+                          </span>
+                        </motion.button>
+                      </CardContent>
+                    </div>
+                  </motion.div>
+                </div>
+              ))}
             </motion.div>
-          ))}
+          </div>
         </div>
       </div>
     </section>

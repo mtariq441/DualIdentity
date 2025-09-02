@@ -1,0 +1,143 @@
+Hero Section (Above the Fold)
+
+Full-width cinematic video of Vienna: historic buildings → transitions into futuristic cityscapes.
+
+Tagline (overlay, large serif font):
+“Where History Inspires Tomorrow.”
+
+Subtext:
+“Leadership, Innovation & Sustainability Experiences in the heart of Vienna.”
+
+Dual CTA buttons (micro-animated):
+
+“Plan a Company Experience”
+
+“Explore School Programs”
+
+2. The Two Pillars (Personal + Urban Greatness)
+
+Split-screen section with smooth scroll animation.
+
+Left: Personal Greatness – portraits of historic leaders, innovators, artists.
+
+Right: Urban Greatness – Vienna skyline, green mobility, architecture.
+
+Hover interaction → fades in short 1-liners (e.g., “Great Leaders. Great Cities. Great Futures.”)
+
+3. Why Choose Us (For Companies & Schools)
+
+Cards with custom icons/illustrations:
+
+Leadership Development Programs
+
+Sustainability Tours & Workshops
+
+Interactive Youth Engagement
+
+Team Building Experiences
+
+Each card has a CTA → “View Programs”.
+
+4. Suggested Programs / Experiences
+
+Carousel-style slider with parallax effects.
+
+Program cards:
+
+Greatness Tours (Leadership, Innovation, Branding, Mindset)
+
+Greatness through Sustainability (Urban planning, Green projects)
+
+Future Vienna (visionary workshops, city planning for tomorrow)
+
+Hover → quick summary overlay.
+
+CTA → “Plan Your Experience”.
+
+5. Storytelling Section (Philosophy)
+
+Large full-bleed background image (Vienna at sunset).
+
+Text overlay:
+
+Past → Present → Future storytelling flow.
+
+Timeline-style design with subtle animated icons.
+
+6. For Companies / For Schools (Dual Paths)
+
+Two-column split with interactive hover states.
+
+Left (Companies):
+
+“Leadership & Innovation Experiences”
+
+Benefits: Incentives, Conference Add-ons, Team Building.
+
+CTA → “Company Solutions”.
+
+Right (Schools & Youth):
+
+“Sustainability & Future Thinking”
+
+Benefits: Interactive Learning, Urban Development, Future Cities.
+
+CTA → “School Programs”.
+
+7. Partners & Affiliations
+
+Scrolling logo marquee (animated but subtle).
+
+Trusted partners (universities, conference brands, sustainability organizations).
+
+Caption: “Trusted by institutions shaping the future.”
+
+8. Testimonials / Case Studies
+
+Video snippets or photo quotes.
+
+Pull quotes from company leaders, teachers, or students.
+
+Before/after impact stories.
+
+9. Blog / Insights Section
+
+Masonry-style layout (like a magazine).
+
+Categories: Leadership • Innovation • Sustainability.
+
+Featured article spotlight with large image.
+
+10. Call-to-Action (Inquiry Form)
+
+Clean, premium form with minimal fields.
+
+Title: “Plan Your Greatness Experience Today.”
+
+Options: Company | School | Conference | Other.
+
+CTA button: “Send Inquiry” (with hover micro-animation).
+
+11. Footer (Premium Finish)
+
+Dual-tone background (deep blue + white accents).
+
+Sections:
+
+Quick Links (Home, About, Tours, Blog, Contact).
+
+Contact Info (Vienna office address, phone, email).
+
+Newsletter signup field with “Stay Inspired”.
+
+Social icons in minimalist monochrome.
+
+🎨 Style & Feel
+
+Colors: Existing palette, dual-accent strategy (Blue = Personal Greatness | Green = Urban Greatness).
+
+Typography: Montserrat (body) + Playfair Display or similar (headings/quotes).
+
+Design vibe: Elegant, cinematic, intellectually inspiring, but friendly.
+
+Interactions: Smooth transitions, parallax effects, hover animations — no clutter.
