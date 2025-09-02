@@ -1,0 +1,151 @@
+Design Principles
+
+Premium, Elegant, Inspiring → blend tourism + education + leadership.
+
+Dual Identity → Visual cues for:
+
+Personal Greatness (leaders, innovation, mindset).
+
+Urban Greatness (sustainability, urban development, future of cities).
+
+Tone: Professional, modern, accessible (not playful, not corporate-bland).
+
+Audience Split → Clearly highlight “For Companies & Conferences” vs. “For Schools & Youth.”
+
+Visual Style: Minimalist elegance like Jacada Travel + thought leadership like TEDx Vienna.
+
+Colors: Keep current palette, introduce two accent colors for dual identity (e.g. Blue for Personal Greatness, Green for Urban Greatness).
+
+🔹 Homepage Layout (Landing Page Focus)
+1. Hero Section
+
+Full-width cinematic image/video of Vienna (historic + modern).
+
+Overlay headline:
+“Where History Inspires Tomorrow.”
+
+Dual CTA buttons:
+
+For Companies & Conferences
+
+For Schools & Youth
+
+Subtext: Past – Present – Future concept explained in 1 line.
+
+2. Pillars Section (Dual Concept)
+
+Split layout (two cards/columns):
+
+Personal Greatness → Leadership, Innovation, Branding, Mindset.
+
+Urban Greatness → Sustainability, City Development, Future Vision.
+
+Icons or subtle illustrations for each pillar.
+
+3. Why Vienna?
+
+Infographic style or timeline showing:
+
+Historic Vienna → Modern sustainability hub.
+
+Quote overlay from a leader/artist.
+
+Visual blend of old architecture + modern green urban design.
+
+4. For Companies & Conferences
+
+Subheading: “Leadership, Innovation & Team Development in Vienna.”
+
+Cards/tiles for:
+
+Suggested Tours & Programs
+
+Benefits (team building, incentives, leadership training)
+
+Case studies (logos or short testimonials from partners)
+
+CTA: Plan Your Experience (form link).
+
+5. For Schools & Youth
+
+Subheading: “Interactive Learning & Sustainability in Action.”
+
+Showcase:
+
+Interactive workshops
+
+Educational city treasure hunts
+
+Sustainability tours
+
+CTA: Book a School Tour.
+
+6. Experiences Section
+
+Showcase 3 categories with elegant cards:
+
+Greatness Tours → Innovation, Branding, Leadership.
+
+Greatness through Sustainability → Recycling, Green Architecture, Urban Planning.
+
+Future Vienna → Visionary workshops.
+
+7. Partners & Affiliations
+
+Logos in a clean carousel.
+
+Text: “Trusted by conferences, universities, and companies shaping the future.”
+
+8. Inspiration / Blog Teaser
+
+Latest 3 blog posts (with strong visuals).
+
+SEO-driven → “Thought Leadership on Education & Innovation.”
+
+9. Contact / Form CTA
+
+Elegant inquiry form: “Plan Your Experience.”
+
+Multi-language (English/German).
+
+Contact details + map pin of Vienna.
+
+10. Footer
+
+Quick links: About Us | Experiences | For Companies | For Schools | Blog | Contact.
+
+Newsletter signup.
+
+Social links.
+
+Privacy & Terms.
+
+🖼️ Visual Mood Board
+
+Hero: Cinematic, documentary-style visuals (Vienna, leaders, green cities).
+
+Typography: Modern sans-serif (like Montserrat / Lato). Accent serif for quotes.
+
+Color Palette:
+
+Base: Current brand blue/white.
+
+Accent 1: Deep Blue → Personal Greatness.
+
+Accent 2: Emerald Green → Urban Greatness.
+
+UI Style: Similar to Jacada Travel + Urban Future Conference.
+
+🚀 Final Touches
+
+Smooth scroll animations (fade/slide).
+
+Use Elementor Pro advanced widgets:
+
+Tabs for dual audiences.
+
+Accordions for FAQs.
+
+Carousels for partners/logos.
+
+Ensure mobile-first design with stacked layouts.
